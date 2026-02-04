@@ -36,6 +36,8 @@
 ---
 
 ### 🔗 Connect
-[LinkedIn](https://www.linkedin.com/in/contact-waqar-yousuf)
+🌐 **Portfolio:** https://waqar-yousuf-portfolio.netlify.app/  
+💼 [LinkedIn](https://www.linkedin.com/in/contact-waqar-yousuf)
+
 
 <p align="center">⭐ Explore my repos & star what you like!</p>
